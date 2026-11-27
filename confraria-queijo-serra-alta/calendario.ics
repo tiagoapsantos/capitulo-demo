@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Capitulo//Calendario de confrarias//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Confraria do Queijo da Serra Alta
+X-WR-TIMEZONE:Europe/Lisbon
+BEGIN:VEVENT
+UID:evento-1@capitulo
+DTSTAMP:20261127T161536Z
+DTSTART:20261215T110000Z
+DTEND:20261215T140000Z
+SUMMARY:Grande Capítulo de Outono
+LOCATION:Salão da Casa do Povo\, Serra Alta
+DESCRIPTION:Entronização de novos confrades e almoço de queijos da serra
+ .\nConfraria do Queijo da Serra Alta\nhttps://tiagoapsantos.github.io/capi
+ tulo-demo/confraria-queijo-serra-alta/eventos/grande-capitulo-de-outono
+URL:https://tiagoapsantos.github.io/capitulo-demo/confraria-queijo-serra-al
+ ta/eventos/grande-capitulo-de-outono
+END:VEVENT
+BEGIN:VEVENT
+UID:evento-2@capitulo
+DTSTAMP:20261127T161536Z
+DTSTART:20270111T110000Z
+DTEND:20270111T140000Z
+SUMMARY:Feira do Queijo e do Pão
+LOCATION:Largo da Feira\, Vale Fundo
+DESCRIPTION:Bancas de produtores\, provas e oficinas para crianças.\nConfr
+ aria do Queijo da Serra Alta\nhttps://tiagoapsantos.github.io/capitulo-dem
+ o/confraria-queijo-serra-alta/eventos/feira-do-queijo-e-do-pao
+URL:https://tiagoapsantos.github.io/capitulo-demo/confraria-queijo-serra-al
+ ta/eventos/feira-do-queijo-e-do-pao
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Capitulo//Calendario de confrarias//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Federação das Confrarias da Serra Alta
+X-WR-TIMEZONE:Europe/Lisbon
+BEGIN:VEVENT
+UID:evento-3@capitulo
+DTSTAMP:20261127T161536Z
+DTSTART:20261207T110000Z
+DTEND:20261207T140000Z
+SUMMARY:Fornada Aberta
+LOCATION:Forno comunitário\, Vale Fundo
+DESCRIPTION:Venha ver acender o forno e provar o pão acabado de cozer.\nCo
+ nfraria do Pão de Centeio de Vale Fundo\nhttps://tiagoapsantos.github.io/
+ capitulo-demo/confraria-pao-centeio/eventos/fornada-aberta
+URL:https://tiagoapsantos.github.io/capitulo-demo/confraria-pao-centeio/eve
+ ntos/fornada-aberta
+END:VEVENT
+BEGIN:VEVENT
+UID:evento-1@capitulo
+DTSTAMP:20261127T161536Z
+DTSTART:20261215T110000Z
+DTEND:20261215T140000Z
+SUMMARY:Grande Capítulo de Outono
+LOCATION:Salão da Casa do Povo\, Serra Alta
+DESCRIPTION:Entronização de novos confrades e almoço de queijos da serra
+ .\nConfraria do Queijo da Serra Alta\nhttps://tiagoapsantos.github.io/capi
+ tulo-demo/confraria-queijo-serra-alta/eventos/grande-capitulo-de-outono
+URL:https://tiagoapsantos.github.io/capitulo-demo/confraria-queijo-serra-al
+ ta/eventos/grande-capitulo-de-outono
+END:VEVENT
+BEGIN:VEVENT
+UID:evento-5@capitulo
+DTSTAMP:20261127T161536Z
+DTSTART:20261227T110000Z
+DTEND:20261227T140000Z
+SUMMARY:Entronização anual
+LOCATION:Quinta do Exemplo\, Serra Alta
+DESCRIPTION:Novos confrades e prova de méis da colheita.\nConfraria do Mel
+  de Urze\nhttps://tiagoapsantos.github.io/capitulo-demo/confraria-mel-urze
+ /eventos/entronizacao-anual
+URL:https://tiagoapsantos.github.io/capitulo-demo/confraria-mel-urze/evento
+ s/entronizacao-anual
+END:VEVENT
+BEGIN:VEVENT
+UID:evento-2@capitulo
+DTSTAMP:20261127T161536Z
+DTSTART:20270111T110000Z
+DTEND:20270111T140000Z
+SUMMARY:Feira do Queijo e do Pão
+LOCATION:Largo da Feira\, Vale Fundo
+DESCRIPTION:Bancas de produtores\, provas e oficinas para crianças.\nConfr
+ aria do Queijo da Serra Alta\nhttps://tiagoapsantos.github.io/capitulo-dem
+ o/confraria-queijo-serra-alta/eventos/feira-do-queijo-e-do-pao
+URL:https://tiagoapsantos.github.io/capitulo-demo/confraria-queijo-serra-al
+ ta/eventos/feira-do-queijo-e-do-pao
+END:VEVENT
+BEGIN:VEVENT
+UID:evento-4@capitulo
+DTSTAMP:20261127T161536Z
+DTSTART:20270205T110000Z
+DTEND:20270205T140000Z
+SUMMARY:Capítulo do Pão
+LOCATION:Igreja e adro\, Vale Fundo
+DESCRIPTION:Cerimónia anual da confraria\, com cortejo dos confrades.\nCon
+ fraria do Pão de Centeio de Vale Fundo\nhttps://tiagoapsantos.github.io/c
+ apitulo-demo/confraria-pao-centeio/eventos/capitulo-do-pao
+URL:https://tiagoapsantos.github.io/capitulo-demo/confraria-pao-centeio/eve
+ ntos/capitulo-do-pao
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Capitulo//Calendario de confrarias//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fornada Aberta
+X-WR-TIMEZONE:Europe/Lisbon
+BEGIN:VEVENT
+UID:evento-3@capitulo
+DTSTAMP:20261127T161536Z
+DTSTART:20261207T110000Z
+DTEND:20261207T140000Z
+SUMMARY:Fornada Aberta
+LOCATION:Forno comunitário\, Vale Fundo
+DESCRIPTION:Venha ver acender o forno e provar o pão acabado de cozer.\nCo
+ nfraria do Pão de Centeio de Vale Fundo\nhttps://tiagoapsantos.github.io/
+ capitulo-demo/confraria-pao-centeio/eventos/fornada-aberta
+URL:https://tiagoapsantos.github.io/capitulo-demo/confraria-pao-centeio/eve
+ ntos/fornada-aberta
+END:VEVENT
+END:VCALENDAR
