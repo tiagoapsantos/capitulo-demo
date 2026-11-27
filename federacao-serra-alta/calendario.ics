@@ -7,7 +7,7 @@ X-WR-CALNAME:Federação das Confrarias da Serra Alta
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
 UID:evento-3@capitulo
-DTSTAMP:20261127T182148Z
+DTSTAMP:20261127T213734Z
 DTSTART:20261207T110000Z
 DTEND:20261207T140000Z
 SUMMARY:Fornada Aberta
@@ -20,7 +20,7 @@ URL:https://tiagoapsantos.github.io/capitulo-demo/confraria-pao-centeio/eve
 END:VEVENT
 BEGIN:VEVENT
 UID:evento-1@capitulo
-DTSTAMP:20261127T182148Z
+DTSTAMP:20261127T213734Z
 DTSTART:20261215T110000Z
 DTEND:20261215T140000Z
 SUMMARY:Grande Capítulo de Outono
@@ -33,7 +33,7 @@ URL:https://tiagoapsantos.github.io/capitulo-demo/confraria-queijo-serra-al
 END:VEVENT
 BEGIN:VEVENT
 UID:evento-5@capitulo
-DTSTAMP:20261127T182148Z
+DTSTAMP:20261127T213734Z
 DTSTART:20261227T110000Z
 DTEND:20261227T140000Z
 SUMMARY:Entronização anual
@@ -46,7 +46,7 @@ URL:https://tiagoapsantos.github.io/capitulo-demo/confraria-mel-urze/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:evento-2@capitulo
-DTSTAMP:20261127T182148Z
+DTSTAMP:20261127T213734Z
 DTSTART:20270111T110000Z
 DTEND:20270111T140000Z
 SUMMARY:Feira do Queijo e do Pão
@@ -59,7 +59,7 @@ URL:https://tiagoapsantos.github.io/capitulo-demo/confraria-queijo-serra-al
 END:VEVENT
 BEGIN:VEVENT
 UID:evento-4@capitulo
-DTSTAMP:20261127T182148Z
+DTSTAMP:20261127T213734Z
 DTSTART:20270205T110000Z
 DTEND:20270205T140000Z
 SUMMARY:Capítulo do Pão
